@@ -86,18 +86,18 @@ export default function Pricing() {
               data-index={index}
               className={`relative p-8 rounded-2xl border transition-all duration-500 ${
                 tier.recommended
-                  ? "border-accent bg-gradient-to-br from-accent/10 to-primary/10 shadow-xl shadow-accent/20 md:scale-105"
-                  : "border-border bg-slate-800 hover:border-accent hover:shadow-lg hover:shadow-accent/10"
+                  ? "border-primary/30 bg-gradient-to-br from-primary/5 to-accent/5 shadow-xl shadow-primary/20 md:scale-105"
+                  : "border-primary/30 bg-gradient-to-br from-primary/5 to-accent/5 hover:border-accent hover:shadow-lg hover:shadow-accent/10"
               } ${visibleCards[index] ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             >
               {tier.recommended && (
-                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-accent text-primary px-4 py-1 rounded-full text-sm font-semibold">
+                <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-sm font-semibold">
                   Recommended
                 </div>
               )}
 
               <h3 className="text-2xl font-bold text-primary mb-2">{tier.name}</h3>
-              <p className="text-foreground/60 mb-6">{tier.description}</p>
+              <p className="text-foreground/70 mb-6">{tier.description}</p>
 
               <div className="mb-8">
                 <span className="text-5xl font-bold text-primary">${tier.price}</span>
@@ -106,11 +106,7 @@ export default function Pricing() {
 
               <Button
                 onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                className={`w-full mb-8 font-semibold py-3 rounded-lg transition-all duration-300 ${
-                  tier.recommended
-                    ? "bg-primary hover:bg-primary/90 text-white shadow-lg hover:shadow-xl hover:shadow-accent/50"
-                    : "border-2 border-primary text-primary hover:bg-primary/10"
-                }`}
+                className="w-full mb-8 font-semibold py-3 rounded-lg transition-all duration-300 bg-primary hover:bg-white text-white hover:text-primary shadow-lg hover:shadow-xl hover:shadow-primary/50"
               >
                 Book Now
               </Button>
@@ -118,7 +114,7 @@ export default function Pricing() {
               <div className="space-y-4">
                 {tier.features.map((feature, featureIndex) => (
                   <div key={featureIndex} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+                    <Check className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                     <span className="text-foreground/70">{feature}</span>
                   </div>
                 ))}
