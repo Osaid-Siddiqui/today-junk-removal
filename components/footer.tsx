@@ -40,12 +40,12 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="relative w-16 h-16">
+              <div className="relative w-24 h-24">
                 <Image
                   src="/logo.png"
                   alt="Today Junk Removal"
-                  width={64}
-                  height={64}
+                  width={96}
+                  height={96}
                   className="w-full h-full object-contain drop-shadow-lg"
                 />
               </div>
