@@ -54,7 +54,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 sm:py-32 bg-primary/5">
+    <section id="contact" className="py-20 sm:py-32 bg-gradient-to-br from-primary/5 via-background to-accent/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold text-primary mb-4">Get Your Free Quote</h2>
@@ -238,7 +238,7 @@ export default function Contact() {
                   <Button
                     type="submit"
                     disabled={isLoading}
-                    className="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-3 rounded-lg transition-all duration-300 disabled:opacity-50"
+                    className="w-full bg-primary hover:bg-white text-white hover:text-primary font-semibold py-3 rounded-lg transition-all duration-300 disabled:opacity-50 shadow-lg hover:shadow-xl hover:shadow-primary/50"
                   >
                     {isLoading ? "Sending..." : "Get Free Quote"}
                   </Button>
