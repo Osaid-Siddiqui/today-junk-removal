@@ -110,7 +110,7 @@ export default function About() {
           {stats.map((stat, index) => (
             <Card
               key={index}
-              className="p-8 text-center bg-slate-800 border border-slate-700 hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 rounded-xl"
+              className="p-8 text-center bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all duration-300 rounded-xl"
             >
               <AnimatedCounter target={stat.value} suffix={stat.suffix} />
               <p className="text-foreground/60 mt-4 font-medium">{stat.label}</p>
