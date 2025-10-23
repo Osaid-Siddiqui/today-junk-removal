@@ -1,5 +1,6 @@
 "use client"
 import { Facebook, Instagram, Twitter, Phone, Mail, MapPin } from "lucide-react"
+import Image from "next/image"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -38,9 +39,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center font-bold text-primary">
-                T
+            <div className="flex items-center gap-3 mb-4">
+              <div className="relative w-16 h-16">
+                <Image
+                  src="/logo.png"
+                  alt="Today Junk Removal"
+                  width={64}
+                  height={64}
+                  className="w-full h-full object-contain drop-shadow-lg"
+                />
               </div>
               <span className="font-bold text-xl">Today</span>
             </div>
