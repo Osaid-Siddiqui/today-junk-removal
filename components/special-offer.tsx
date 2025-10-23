@@ -35,7 +35,7 @@ export default function SpecialOffer() {
         </button>
 
         <div className="pr-6">
-          <h3 className="text-2xl font-bold text-primary mb-2">Special Offer!</h3>
+          <h3 className="text-2xl font-bold text-white mb-2">Special Offer!</h3>
           <p className="text-foreground/80 mb-4 text-sm">
             Get 15% off your first junk removal service. Limited time offer!
           </p>

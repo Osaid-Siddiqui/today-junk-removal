@@ -31,7 +31,7 @@ export default function ScrollToTop() {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 z-40 w-12 h-12 bg-primary hover:bg-primary/90 text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:shadow-accent/50 transition-all duration-300 animate-fade-in"
+          className="fixed bottom-8 left-8 z-40 w-12 h-12 bg-white hover:bg-white/90 text-primary rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:shadow-primary/50 transition-all duration-300 animate-fade-in"
           aria-label="Scroll to top"
         >
           <ChevronUp size={24} />
