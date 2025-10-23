@@ -72,7 +72,7 @@ export default function Services() {
   }, [])
 
   return (
-    <section id="services" className="py-20 sm:py-32 bg-primary/5">
+    <section id="services" className="py-20 sm:py-32 bg-gradient-to-br from-primary/5 via-background to-accent/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold text-primary mb-4">Our Services</h2>
@@ -88,7 +88,7 @@ export default function Services() {
               <Card
                 key={index}
                 data-index={index}
-                className={`p-0 bg-slate-800 border border-border rounded-xl transition-all duration-500 hover:border-accent hover:shadow-lg hover:shadow-accent/20 hover:-translate-y-2 group cursor-pointer ${
+                className={`p-0 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl transition-all duration-500 hover:border-primary hover:shadow-lg hover:shadow-primary/20 hover:-translate-y-2 group cursor-pointer ${
                   visibleCards[index] ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
               >
