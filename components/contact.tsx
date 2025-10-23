@@ -67,21 +67,21 @@ export default function Contact() {
           {/* Contact Information */}
           <div>
             <div className="space-y-8">
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <Phone className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">Phone</h3>
-                    <a href="tel:204-698-4469" className="text-accent hover:text-primary transition-colors">
+                    <a href="tel:204-698-4469" className="text-primary hover:text-primary/80 transition-colors font-medium">
                       204-698-4469
                     </a>
                   </div>
                 </div>
               </Card>
 
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <Mail className="w-6 h-6 text-primary" />
@@ -90,7 +90,7 @@ export default function Contact() {
                     <h3 className="font-semibold text-foreground mb-1">Email</h3>
                     <a
                       href="mailto:todayjunkremoval@gmail.com"
-                      className="text-accent hover:text-primary transition-colors"
+                      className="text-primary hover:text-primary/80 transition-colors font-medium"
                     >
                       todayjunkremoval@gmail.com
                     </a>
@@ -98,14 +98,14 @@ export default function Contact() {
                 </div>
               </Card>
 
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <MapPin className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">Service Areas</h3>
-                    <p className="text-foreground/60 text-sm">
+                    <p className="text-foreground/70 text-sm">
                       Winnipeg, St. Vital, St. Boniface, Transcona, St. James, North End & surrounding areas
                     </p>
                   </div>
@@ -131,15 +131,15 @@ export default function Contact() {
           {/* Contact Form */}
           <div>
             {submitted ? (
-              <Card className="p-8 bg-slate-800 border border-border rounded-xl flex flex-col items-center justify-center min-h-96">
-                <CheckCircle className="w-16 h-16 text-accent mb-4" />
+              <Card className="p-8 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl flex flex-col items-center justify-center min-h-96">
+                <CheckCircle className="w-16 h-16 text-primary mb-4" />
                 <h3 className="text-2xl font-bold text-primary mb-2">Message Sent!</h3>
-                <p className="text-foreground/60 text-center">
+                <p className="text-foreground/70 text-center">
                   Thank you for contacting us. We'll get back to you within 24 hours.
                 </p>
               </Card>
             ) : (
-              <Card className="p-8 bg-slate-800 border border-border rounded-xl">
+              <Card className="p-8 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Name</label>
