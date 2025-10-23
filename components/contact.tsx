@@ -54,7 +54,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 sm:py-32 bg-primary/5">
+    <section id="contact" className="py-20 sm:py-32 bg-gradient-to-br from-primary/5 via-background to-accent/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl sm:text-5xl font-bold text-primary mb-4">Get Your Free Quote</h2>
@@ -67,21 +67,21 @@ export default function Contact() {
           {/* Contact Information */}
           <div>
             <div className="space-y-8">
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <Phone className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">Phone</h3>
-                    <a href="tel:204-698-4469" className="text-accent hover:text-primary transition-colors">
+                    <a href="tel:204-698-4469" className="text-primary hover:text-primary/80 transition-colors font-medium">
                       204-698-4469
                     </a>
                   </div>
                 </div>
               </Card>
 
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <Mail className="w-6 h-6 text-primary" />
@@ -90,7 +90,7 @@ export default function Contact() {
                     <h3 className="font-semibold text-foreground mb-1">Email</h3>
                     <a
                       href="mailto:todayjunkremoval@gmail.com"
-                      className="text-accent hover:text-primary transition-colors"
+                      className="text-primary hover:text-primary/80 transition-colors font-medium"
                     >
                       todayjunkremoval@gmail.com
                     </a>
@@ -98,26 +98,32 @@ export default function Contact() {
                 </div>
               </Card>
 
-              <Card className="p-6 bg-slate-800 border border-border rounded-xl hover:border-accent hover:shadow-lg hover:shadow-accent/20 transition-all">
+              <Card className="p-6 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl hover:border-primary hover:shadow-lg hover:shadow-primary/20 transition-all">
                 <div className="flex items-start gap-4">
                   <div className="p-3 bg-primary/10 rounded-lg">
                     <MapPin className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="font-semibold text-foreground mb-1">Service Areas</h3>
-                    <p className="text-foreground/60 text-sm">
+                    <p className="text-foreground/70 text-sm">
                       Winnipeg, St. Vital, St. Boniface, Transcona, St. James, North End & surrounding areas
                     </p>
                   </div>
                 </div>
               </Card>
 
-              {/* Embedded Map Placeholder */}
-              <div className="w-full h-64 bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl flex items-center justify-center border border-border">
-                <div className="text-center">
-                  <MapPin className="w-12 h-12 text-primary/50 mx-auto mb-2" />
-                  <p className="text-foreground/50">Winnipeg, MB</p>
-                </div>
+              {/* Embedded Map */}
+              <div className="w-full h-80 rounded-xl overflow-hidden border border-primary/30 shadow-lg">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2823.5380036550687!2d-97.13809092346718!3d49.89010947144987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52a68a57f7d8a5df%3A0x7f7f7f7f7f7f7f7f!2sWinnipeg%2C%20MB!5e0!3m2!1sen!2sca!4v1234567890"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Today Junk Removal Service Area - Winnipeg, MB"
+                />
               </div>
             </div>
           </div>
@@ -125,15 +131,15 @@ export default function Contact() {
           {/* Contact Form */}
           <div>
             {submitted ? (
-              <Card className="p-8 bg-slate-800 border border-border rounded-xl flex flex-col items-center justify-center min-h-96">
-                <CheckCircle className="w-16 h-16 text-accent mb-4" />
+              <Card className="p-8 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl flex flex-col items-center justify-center min-h-96">
+                <CheckCircle className="w-16 h-16 text-primary mb-4" />
                 <h3 className="text-2xl font-bold text-primary mb-2">Message Sent!</h3>
-                <p className="text-foreground/60 text-center">
+                <p className="text-foreground/70 text-center">
                   Thank you for contacting us. We'll get back to you within 24 hours.
                 </p>
               </Card>
             ) : (
-              <Card className="p-8 bg-slate-800 border border-border rounded-xl">
+              <Card className="p-8 bg-gradient-to-br from-primary/5 to-accent/5 border border-primary/30 rounded-xl">
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-2">Name</label>
@@ -143,7 +149,7 @@ export default function Contact() {
                       value={formData.name}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background"
+                      className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground"
                       placeholder="Your name"
                     />
                   </div>
@@ -157,7 +163,7 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background"
+                        className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground"
                         placeholder="your@email.com"
                       />
                     </div>
@@ -169,7 +175,7 @@ export default function Contact() {
                         value={formData.phone}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background"
+                        className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground"
                         placeholder="204-XXX-XXXX"
                       />
                     </div>
@@ -183,7 +189,7 @@ export default function Contact() {
                       value={formData.address}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background"
+                      className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground"
                       placeholder="Your address"
                     />
                   </div>
@@ -195,7 +201,7 @@ export default function Contact() {
                       value={formData.junkType}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background"
+                      className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground"
                     >
                       <option value="">Select a category</option>
                       <option value="furniture">Furniture & Appliances</option>
@@ -213,7 +219,7 @@ export default function Contact() {
                       value={formData.message}
                       onChange={handleChange}
                       rows={4}
-                      className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-background resize-none"
+                      className="w-full px-4 py-2 border border-primary/30 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 bg-white text-foreground resize-none"
                       placeholder="Tell us more about your junk removal needs..."
                     />
                   </div>
@@ -232,7 +238,7 @@ export default function Contact() {
                   <Button
                     type="submit"
                     disabled={isLoading}
-                    className="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-3 rounded-lg transition-all duration-300 disabled:opacity-50"
+                    className="w-full bg-primary hover:bg-white text-white hover:text-primary font-semibold py-3 rounded-lg transition-all duration-300 disabled:opacity-50 shadow-lg hover:shadow-xl hover:shadow-primary/50"
                   >
                     {isLoading ? "Sending..." : "Get Free Quote"}
                   </Button>
